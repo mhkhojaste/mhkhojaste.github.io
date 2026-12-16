@@ -2,224 +2,79 @@
 <html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Homepage of Mohammadhossein Khojasteh">
-    <meta name="author" content="Mohammadhossein Khojasteh">
-
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="fonts/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/page.css">
-
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-
-    <script src="js/page.js"></script>
-    <script src="js/publications.json"></script>
-    <script src="js/publications.js"></script>
-
-    <title style="color: #1b3959;">Mohammadhossein Khojasteh - CV</title>
-
-    <style>
-        body {
-            background-color: #ccd7e0;
-            color: #000;
-			font-family: "Times New Roman", Times, serif;
-        }
-
-        .navbar {
-            background-color: #000;
-        }
-
-        .nav-link {
-            color: #fff;
-        }
-
-        .navbar-expand {
-            justify-content: center;
-        }
-
-        .profile {
-            max-width: 300px;
-            border: 2px solid #007BFF;
-            border-radius: 50%;
-        }
-
-        .intro {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .card-title {
-            color: #1b3959;
-        }
-
-        .btn {
-            margin: 5px;
-            background-color: #fff;
-            color: #000;
-            text-align: center;
-        }
-
-        .btn:hover {
-            background-color: #1b3959;
-            color: #fff;
-        }
-
-        .lead {
-            color: #000;
-        }
-
-        .list-group-item {
-            background-color: #fff;
-        }
-
-        .badge-primary {
-            background-color: #007BFF;
-        }
-
-        #cv-button {
-            margin-top: 10px;
-        }
-		
-		.footer {
-			margin-top: 20px; 
-		}
-		
-		.col-md-9 {
-			text-align: justify;
-			text-justify: inter-word;
-		}
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammadhossein Khojasteh</title>
+  <meta name="description" content="Mohammadhossein Khojasteh, PhD candidate at Vrije Universiteit Amsterdam working on analogical reasoning and neuro-symbolic AI.">
+  <meta name="author" content="Mohammadhossein Khojasteh">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <nav class="navbar navbar-expand navbar-centered">
-        <ul class="navbar-nav">
-            <li class="nav-item">
-                <a id="about_nav" class="nav-link" href="#background_hd">About</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" href="#publications_nav">Publications</a>
-            </li>
-        </ul>
-    </nav>
+  <nav class="masthead" aria-label="Main">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="https://drive.google.com/file/d/1P4HKwfQX0nkTgiipFK3qE_hllm_6oLvX/view?usp=sharing">CV</a></li>
+    </ul>
+  </nav>
 
-    <a href="#" id="toTopBtn" class="cd-top text-replace js-cd-top cd-top--is-visible cd-top--fade-out" data-abc="true"></a>
-
-    <main id="background_hd" role="main" class="container pt-5">
-        <div class="card mb-3 pt-3 border-0">
-            <div class="row">
-                <div class="col-md-4 col-xs-12 text-center">
-                    <img src="img/my_pic_mh.jfif" class="profile thumbnail rounded-circle">
-                </div>
-                <div class="col-md-8 col-xs-12 d-flex intro">
-                    <div class="card-body">
-                        <h1 class="card-title text-center text-monospace">Mohammadhossein Khojasteh</h1>
-                        <div class="intro">
-                            <a class="btn" data-toggle="tooltip" title="Download CV" id="cv-button"
-                                href="https://drive.google.com/file/d/1P4HKwfQX0nkTgiipFK3qE_hllm_6oLvX/view?usp=sharing">
-                                CV
-                            </a>
-                            <a class="btn" data-toggle="tooltip" title="LinkedIn"
-                                href="https://www.linkedin.com/in/mohammadhosseinkhojasteh">
-                                <i class="fa fa-linkedin" aria-hidden="true" style="color: #007BFF;"></i> LinkedIn
-                            </a>
-                            <a class="btn" data-toggle="tooltip" title="Google Scholar"
-                                href="https://scholar.google.com/citations?user=m105gGEAAAAJ&hl=en&authuser=3">
-                                <i class="fa fa-graduation-cap" aria-hidden="true" style="color: #007BFF;"></i> Google Scholar
-                            </a>
-                        </div>
-                        <p class="card-text text-center text-monospace" style="color: #000; font-size: 14px;">
-                            <u>mohammadhosseinkhojaste@gmail.com</u>
-                        </p>
-						<p class="card-text text-center text-monospace" style="color: #000; font-size: 14px;">
-                            <u>m.khojasteh@vu.nl</u>
-                        </p>
-                        <p class="card-text text-center text-monospace" style="color: #000;">AI Researcher</p>
-                        <p class="card-text text-center text-monospace" style="color: #000;">Phd Candidate</p>
-                        <p class="card-text text-center text-monospace" style="color: #000;">Vrije Universiteit Amsterdam</p>
-                        <p class="card-text text-center text-monospace" style="color: #000;">Amsterdam, Netherlands</p>
-                    </div>
-                </div>
-            </div>
+  <div class="layout">
+    <!-- The sidebar is repeated in index.html and publications.html: edit both. -->
+    <aside class="sidebar">
+      <div class="profile">
+        <img src="img/my_pic_mh.jfif" width="640" height="640" alt="Portrait of Mohammadhossein Khojasteh">
+        <div>
+          <p class="name">Mohammadhossein Khojasteh</p>
+          <p>PhD Candidate at Vrije Universiteit Amsterdam</p>
         </div>
-
-        <div class="row">
-            <div class="col"></div>
-            <div class="col-md-9 col-xs-12">
-                <h2 class="mt-4 text-center"><b> About Me</b></h2>
-                <p class="lead text-justify">
-                    Hello! I'm Mohammadhossein Khojasteh, and I have recently started my PhD at <a
-                        href="https://vu.nl/nl">Vrije Universiteit Amsterdam</a> under the supervision of <a
-                        href="https://www.ilievski.info/">Prof. Filip Ilievski</a>. During my PhD, I will focus on identifying figures of speech like analogical abstraction and exploring neuro-symbolic methods with large language models to develop explainable models for these tasks.
-						My interests lie around Neural-Symbolic models, Explainable AI, Reasoning, Large Language Models (LLMs), and Generative Adversarial Networks (GANs).
-                </p>
-            </div>
-            <div class="col"></div>
-        </div>
-
-        <h2 id="publications_nav" class="mt-5 text-center"><b>Publications</b></h2>
-        <ul class="list-group" id="pubs_conf">
-            <li class="list-group-item pub-item" id="pub-11">
-                <div class="row d-flex flex-wrap align-items-center">
-                    <div class="col-md-3 d-none d-md-block">
-                        <img src="img/arch_english.jpg" width="100%" style="display: block; margin-left: auto;">
-                    </div>
-                    <div class="col-xs-12 col-md-9">
-                        <div style="color: #000;">
-                            <h5><b>Emulating the Human Mind: A Neural-symbolic Link Prediction Model with Fast and Slow Reasoning
-                                    and Filtered Rules</b> <span style="font-size: 14px;">[<a
-                                    href="https://arxiv.org/abs/2310.13996">Read more</a>]</span></h5>
-                        </div>
-                        <b style="color: #000; font-size: 14px;"> <u> Mohammad Hossein Khojasteh</u>, Najmeh Torabian, Ali Farjami, Saeid
-                            Hosseini, Behrouz Minaei-Bidgoli</b>
-                    </div>
-                </div>
-            </li>
-            <li class="list-group-item pub-item" id="pub-12">
-                <div class="row d-flex flex-wrap align-items-center">
-                    <div class="col-md-3 d-none d-md-block">
-                        <img src="img/default_reasoner.png" width="100%" style="display: block; margin-left: auto;">
-                    </div>
-                    <div class="col-xs-12 col-md-9">
-                        <div style="color: #000;">
-                            <h5><b>Borhan: A Novel System for Prioritized Default Logic</b> <span style="font-size: 14px;">[<a
-                                    href="https://arxiv.org/abs/2310.18224">Read more</a>]</span></h5>
-                        </div>
-                        <b style="color: #000; font-size: 14px;">Alireza Shahbazi, <u> Mohammad Hossein Khojasteh</u>,
-                            Behrouz Minaei-Bidgoli</b>
-                    </div>
-                </div>
-            </li>
-            <li class="list-group-item pub-item" id="pub-13">
-                <div class="row d-flex flex-wrap align-items-center">
-                    <div class="col-md-3 d-none d-md-block">
-                        <img src="img/comapring.png" width="100%" style="display: block; margin-left: auto;">
-                    </div>
-                    <div class="col-xs-12 col-md-9">
-                        <div style="color: #000;">
-                            <h5><b>GMFIM: A Generative Mask-guided Facial Image Manipulation Model for Privacy Preservation</b>
-                                <span style="font-size: 14px; font-size: 14px;">[<a
-                                    href="https://www.sciencedirect.com/science/article/abs/pii/S0097849323000365">Read more</a>]</span>
-                            </h5>
-                        </div>
-                        <b style="color: #000; font-size: 14px;"><u> Mohammad Hossein Khojasteh</u>, Nastaran Moradzadeh Farid, Ahmad Nickabadi</b>
-                    </div>
-                </div>
-            </li>
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Amsterdam, Netherlands</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2V5zm10 7.2L4.6 7H4v1.2l8 5.6 8-5.6V7h-.6L12 12.2z"/></svg> <a href="mailto:m.khojasteh@vu.nl">Email (VU)</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2V5zm10 7.2L4.6 7H4v1.2l8 5.6 8-5.6V7h-.6L12 12.2z"/></svg> <a href="mailto:mohammadhosseinkhojaste@gmail.com">Email (personal)</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zM5 13.2V17c0 1.7 3.1 4 7 4s7-2.3 7-4v-3.8l-7 3.8-7-3.8z"/></svg> <a href="https://scholar.google.com/citations?user=m105gGEAAAAJ&amp;hl=en">Google Scholar</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg> <a href="https://github.com/mhkhojaste">GitHub</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3V3zm3 7v8h2.6v-8H6zm1.3-4.1a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM10.3 10v8h2.6v-4.2c0-1.2.5-1.9 1.5-1.9s1.4.7 1.4 1.9V18h2.6v-4.7c0-2.3-1.2-3.5-2.9-3.5-1.3 0-2.1.6-2.6 1.4V10h-2.6z"/></svg> <a href="https://www.linkedin.com/in/mohammadhosseinkhojasteh">LinkedIn</a></li>
         </ul>
+      </div>
+    </aside>
+
+    <main>
+      <h1>Mohammadhossein Khojasteh</h1>
+      <p>I am a PhD candidate at <a href="https://vu.nl/en">Vrije Universiteit Amsterdam</a>, supervised by <a href="https://www.ilievski.info/">Filip Ilievski</a>.</p>
+      <p>My research is on analogical reasoning: mapping different domains by their structural similarity. I study how to extract and represent the abstractions that analogies depend on, where large language models fall short, and how neuro-symbolic methods can make models better at it and easier to explain.</p>
+      <p><strong>Interests:</strong> Natural Language Processing, Neural-Symbolic AI, Explainable AI, Computer Vision</p>
+
+      <h2 id="news">News</h2>
+      <!-- Newest first. To add an item, copy one <li> block. -->
+      <ul class="news">
+        <li>
+          <time datetime="2026-10">Oct 2026</time>
+          <span>Our paper <a href="https://doi.org/10.1007/s13218-026-00929-9">StretchBot</a>, on neuro-symbolic guidance with assistive robots, is published in <em>KI - Künstliche Intelligenz</em>.</span>
+        </li>
+        <li>
+          <time datetime="2026-09">Sep 2026</time>
+          <span>My doctoral consortium paper, <a href="https://www.ijcai.org/proceedings/2026/944">Towards Cognitively-aligned AI with Analogical Reasoning Abilities</a>, appears in the IJCAI 2026 proceedings.</span>
+        </li>
+        <li>
+          <time datetime="2026-03">Mar 2026</time>
+          <span>New preprint: <a href="https://arxiv.org/abs/2603.29997">Enhancing Structural Mapping with LLM-derived Abstractions for Analogical Reasoning in Narratives</a>. The <a href="https://github.com/mhkhojaste/narrative-analogy">code</a> is available.</span>
+        </li>
+        <li>
+          <time datetime="2025-08">Aug 2025</time>
+          <span>New preprint: <a href="https://arxiv.org/abs/2508.10956">A Study of Commonsense Reasoning over Visual Object Properties</a>, led by Abhishek Kolari.</span>
+        </li>
+        <li>
+          <time datetime="2024">2024</time>
+          <span>I started my PhD at Vrije Universiteit Amsterdam, supervised by Filip Ilievski.</span>
+        </li>
+      </ul>
     </main>
+  </div>
 
-    <footer class="footer">
-        <div class="container strip">
-			<span class="sm" id="modified" style="color: #000;">Last modified: 31/08/2024</span>
-		</div>
-
-    </footer>
-
+  <footer class="footer">
+    <p>&copy; 2026 Mohammadhossein Khojasteh. Last updated December 2026.</p>
+  </footer>
 </body>
 
 </html>
